@@ -128,4 +128,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update sunday arrivals workbook"
+          git pull --rebase origin main
           git push
